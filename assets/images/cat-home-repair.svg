@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Home Repair icon">
+  <rect width="80" height="80" rx="14" fill="#EEF4FA"/>
+  <path d="M16 39L40 19l24 20" fill="none" stroke="#173B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 36v24h34V36" fill="none" stroke="#2D67A3" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M35 49l10-10m-7-2a5 5 0 0 1 7 7l-9 9a4 4 0 0 1-5-5l9-9z" fill="none" stroke="#EF7D32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

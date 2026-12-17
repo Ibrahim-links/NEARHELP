@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Learning icon">
+  <rect width="80" height="80" rx="14" fill="#EEF4FA"/>
+  <path d="M16 26c8-3 17-2 24 3 7-5 16-6 24-3v32c-8-3-17-2-24 3-7-5-16-6-24-3V26z" fill="#FFFFFF" stroke="#173B6C" stroke-width="3.5" stroke-linejoin="round"/>
+  <line x1="40" y1="29" x2="40" y2="61" stroke="#2D67A3" stroke-width="3"/>
+  <line x1="23" y1="36" x2="34" y2="37" stroke="#EF7D32" stroke-width="3" stroke-linecap="round"/>
+  <line x1="23" y1="44" x2="34" y2="45" stroke="#2D67A3" stroke-width="3" stroke-linecap="round"/>
+  <line x1="46" y1="37" x2="57" y2="36" stroke="#2D67A3" stroke-width="3" stroke-linecap="round"/>
+  <line x1="46" y1="45" x2="57" y2="44" stroke="#EF7D32" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" aria-label="Illustrative map-style coverage diagram of Islamabad and Rawalpindi showing major service zones">
+  <rect width="640" height="430" rx="14" fill="#EEF4FA"/>
+  <!-- Margalla Hills ridge -->
+  <path d="M0 86 Q90 36 185 66 T380 52 T560 68 L640 54 L640 0 L0 0 Z" fill="#173B6C" opacity="0.14"/>
+  <path d="M0 74 Q120 40 240 66 T480 54 T640 64 L640 0 L0 0 Z" fill="#2D67A3" opacity="0.14"/>
+  <text x="24" y="40" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#173B6C">Margalla Hills Backdrop</text>
+
+  <!-- Islamabad Sectors -->
+  <text x="24" y="108" font-family="Poppins, Segoe UI, sans-serif" font-size="15.5" font-weight="700" fill="#173B6C">Islamabad Coverage Zones</text>
+
+  <rect x="24" y="122" width="142" height="82" rx="8" fill="#FFFFFF" stroke="#2D67A3" stroke-width="1.5"/>
+  <circle cx="38" cy="144" r="5" fill="#EF7D32"/>
+  <text x="50" y="148" font-family="Poppins, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#173B6C">F-6 / F-7 / F-8</text>
+  <text x="34" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Northern sectors</text>
+  <text x="34" y="187" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">and markaz hubs</text>
+
+  <rect x="176" y="122" width="142" height="82" rx="8" fill="#FFFFFF" stroke="#2D67A3" stroke-width="1.5"/>
+  <circle cx="190" cy="144" r="5" fill="#2D67A3"/>
+  <text x="202" y="148" font-family="Poppins, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#173B6C">G-6 to G-11</text>
+  <text x="186" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Central sectors &amp;</text>
+  <text x="186" y="187" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">family blocks</text>
+
+  <rect x="328" y="122" width="146" height="82" rx="8" fill="#FFFFFF" stroke="#2D67A3" stroke-width="1.5"/>
+  <circle cx="342" cy="144" r="5" fill="#EF7D32"/>
+  <text x="354" y="148" font-family="Poppins, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#173B6C">H-8 / I-8 / I-10</text>
+  <text x="338" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Campus belt and</text>
+  <text x="338" y="187" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">southern sectors</text>
+
+  <rect x="484" y="122" width="132" height="82" rx="8" fill="#FFFFFF" stroke="#2D67A3" stroke-width="1.5"/>
+  <circle cx="498" cy="144" r="5" fill="#2D67A3"/>
+  <text x="510" y="148" font-family="Poppins, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#173B6C">E-11 / D-12</text>
+  <text x="494" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Western foothills</text>
+  <text x="494" y="187" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">&amp; nearby sectors</text>
+
+  <!-- Twin-cities boundary divider -->
+  <line x1="24" y1="232" x2="616" y2="232" stroke="#2D67A3" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="444" y="219" width="166" height="26" rx="4" fill="#FFFFFF" stroke="#B8CCE0"/>
+  <text x="527" y="236" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#173B6C">Twin Cities Corridor</text>
+
+  <!-- Rawalpindi Areas -->
+  <text x="24" y="272" font-family="Poppins, Segoe UI, sans-serif" font-size="15.5" font-weight="700" fill="#173B6C">Rawalpindi Coverage Zones</text>
+
+  <rect x="24" y="288" width="186" height="86" rx="8" fill="#FFFFFF" stroke="#173B6C" stroke-width="1.5"/>
+  <circle cx="40" cy="310" r="5" fill="#EF7D32"/>
+  <text x="52" y="314" font-family="Poppins, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#173B6C">Saddar &amp; Chaklala</text>
+  <text x="36" y="336" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Cantonment, Scheme III,</text>
+  <text x="36" y="353" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">and nearby roads</text>
+
+  <rect x="226" y="288" width="188" height="86" rx="8" fill="#FFFFFF" stroke="#173B6C" stroke-width="1.5"/>
+  <circle cx="242" cy="310" r="5" fill="#2D67A3"/>
+  <text x="254" y="314" font-family="Poppins, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#173B6C">Satellite Town</text>
+  <text x="238" y="336" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Commercial Market,</text>
+  <text x="238" y="353" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">Shamsabad &amp; Murree Rd</text>
+
+  <rect x="430" y="288" width="186" height="86" rx="8" fill="#FFFFFF" stroke="#173B6C" stroke-width="1.5"/>
+  <circle cx="446" cy="310" r="5" fill="#EF7D32"/>
+  <text x="458" y="314" font-family="Poppins, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#173B6C">Bahria / DHA Belt</text>
+  <text x="442" y="336" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#26364A">Islamabad Highway,</text>
+  <text x="442" y="353" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">IST vicinity &amp; phases</text>
+
+  <text x="24" y="405" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#4C6076">Illustrative diagram — exact service coverage is written in text on every listing.</text>
+</svg>

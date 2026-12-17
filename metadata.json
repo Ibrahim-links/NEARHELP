@@ -1,0 +1,6 @@
+{
+  "name": "NearHelp — Rawalpindi & Islamabad Local Services Directory",
+  "description": "A static HTML and CSS local services directory for residents, students, and families in Rawalpindi and Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
