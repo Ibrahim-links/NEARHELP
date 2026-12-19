@@ -8,6 +8,11 @@ NearHelp is a static HTML and CSS semester project website for **Applications of
 - Muhammad Daniyal
 - Ayesha Tanveer
 
+## Live Website Links
+
+- **GitHub Pages:** https://ibrahim-links.github.io/NEARHELP/
+- **Vercel:** https://nearhelp-ruddy.vercel.app/
+
 ## Folder Structure
 
 - `index.html` — Home page
